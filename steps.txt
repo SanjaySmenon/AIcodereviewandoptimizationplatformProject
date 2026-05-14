@@ -1,0 +1,11 @@
+terminal 1
+cd "d:\SANJAY\MTECH\Fullstack\project\ai-code-review-frontend\ai-service"
+uvicorn app:app --host 0.0.0.0 --port 8000
+
+terminal 2
+cd "d:\SANJAY\MTECH\Fullstack\project\ai-code-review-frontend\backend"
+npm run dev
+
+terminal 3
+cd "d:\SANJAY\MTECH\Fullstack\project\ai-code-review-frontend"
+npm run dev
